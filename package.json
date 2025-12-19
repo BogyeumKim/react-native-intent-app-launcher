@@ -48,7 +48,8 @@
     "type": "git",
     "url": "git+https://github.com/BogyeumKim/react-native-intent-app-launcher.git"
   },
-  "author": "BogyeumKim <namastae112@gmail.com> (https://github.com/BogyeumKim)",
+  "author": "BogyeumKim",
+  "homepage": "https://github.com/BogyeumKim/react-native-intent-app-launcher",
   "license": "MIT",
   "bugs": {
     "url": "https://github.com/BogyeumKim/react-native-intent-app-launcher/issues"
