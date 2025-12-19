@@ -1,6 +1,6 @@
 {
   "name": "react-native-intent-app-launcher",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Android intent주소를 파싱하여 실행하는 런처 유틸리티",
   "main": "./lib/module/index.js",
   "types": "./lib/typescript/src/index.d.ts",
